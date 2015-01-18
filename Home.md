@@ -4,6 +4,8 @@ Welcome to the PRIMETIME4U Server wiki!
 
 [Client Repository](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient)
 
+- The server app, hosted on Google Appengine, basically has a function of daily scraper (of movies) and manages a database which contains Movies, Artists and Users. It aims to send to the client Android app some Movie suggestions based on User's tastes which are recorded on Server side during the use of PRIMETIME4U.
+
 - We have set our project description into README of our server/client repos, including links to our presentations and, as a funny extra, a free simple web API (in our server README) to read movie schedule for every evening.
 
 - We have our feature list roadmap implemented as group of issues on the GitHub Issue page of each repository (server and client)
