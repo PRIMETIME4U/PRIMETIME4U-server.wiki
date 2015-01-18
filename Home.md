@@ -8,6 +8,10 @@ Welcome to the PRIMETIME4U Server wiki!
 
 - We have our feature list roadmap implemented as group of issues on the GitHub Issue page of each repository (server and client)
 
+- During our development, we will regularly upgrade our alpha .apk in order to provide to our testers the latest version available
+
+- We are designing our app following the initial mockups (both Alpha apk and mockups can be found in the following links)
+
 [Mockup link](https://drive.google.com/folderview?id=0Bz5f9WmnfZpBZXQzS2c1TGZOVUE&usp=sharing)
 
 [Alpha-version of Android app, will be in constant upgrade](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient/blob/master/app/app-debug.apk)
