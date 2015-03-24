@@ -16,10 +16,8 @@ PRIMETIME4U project is Android based, so for a more detailed wiki, we incourage 
 
 - We have our feature list roadmap implemented as group of issues on the GitHub Issue page of each repository (server and client)
 
-- During our development, we will regularly upgrade our alpha .apk in order to provide to our testers the latest version available
+###Technical usage
+- This repository is the backend of Android application, main usage is done through **api.py** module which is the interface between client and server. 
 
-- We are designing our app following the initial mockups (both Alpha apk and mockups can be found in the following links)
 
-[Mockup link](https://drive.google.com/folderview?id=0Bz5f9WmnfZpBZXQzS2c1TGZOVUE&usp=sharing)
 
-[Alpha-version of Android app, will be in constant upgrade](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient/blob/master/app/app-debug.apk)
